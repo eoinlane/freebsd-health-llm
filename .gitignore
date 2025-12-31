@@ -1,0 +1,22 @@
+# logs and runtime artifacts
+/var/log/health/
+.health_prompt.*
+.health_analyze.*
+*.analysis.txt
+
+# secrets
+*.key
+*.pem
+*.pub
+
+# python
+__pycache__/
+*.pyc
+
+# editor
+*.swp
+*.bak
+.DS_Store
+
+# ollama / models
+*.gguf
